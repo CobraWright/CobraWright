@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi there, I'm CobraWright ☕
 
-<!--
-**CobraWright/CobraWright** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack engineer · HTML & CSS
 
-Here are some ideas to get you started:
+**Toolbox:** SQL & PostgreSQL, Kotlin, Scala, Go, Python, Go & Rust, TypeScript & Next.js, OCaml
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Who am I
+
+- 🔭 Currently building a weekend experiment
+- 🗣️ Speaks Norwegian, Romanian & a bit of English
+- 📍 Based in Penang
+
+### Spoken languages
+
+- Speaks French & Czech
+
+### Fun fact
+
+- ⚡ I prefer tabs, but I will not fight you about it.
